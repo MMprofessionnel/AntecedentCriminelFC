@@ -20,3 +20,10 @@ flowchart TD
   M --> N[Determine FormType from EmploymentGroup]
   N --> O[Output: EmployeeId, DueDate,<br/>Notice6m, Notice3m, Notice1m, FormType]
   O --> END[End]
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
